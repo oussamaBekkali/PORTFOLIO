@@ -1,0 +1,41 @@
+{
+  "title": "THE DEVELOPER SYSTEM \u2014 OUSSAMA BEKKALI",
+  "duration_seconds": 42,
+  "frame_rate": 60,
+  "frame_count": 2520,
+  "resolution": "1920x1080",
+  "audio": "48 kHz stereo AAC, 192 kb/s encode; original synthesized score and effects",
+  "video": "H.264 / AVC via GStreamer OpenH264",
+  "shots": [
+    {
+      "start": 0,
+      "end": 6,
+      "title": "System initialization"
+    },
+    {
+      "start": 6,
+      "end": 13,
+      "title": "Character reveal"
+    },
+    {
+      "start": 13,
+      "end": 19,
+      "title": "Dalbi arrives"
+    },
+    {
+      "start": 19,
+      "end": 27,
+      "title": "Skill attributes"
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "title": "Portfolio showcase"
+    },
+    {
+      "start": 36,
+      "end": 42,
+      "title": "Final transmission"
+    }
+  ]
+}
