@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T21:20:00Z",
+  "title": "Design System: Oussama Bekkali // Character Status",
+  "extensions": {
+    "colorMeta": {
+      "void": {
+        "role": "background",
+        "displayName": "Deep Navy Void"
+      },
+      "electric-blue": {
+        "role": "primary",
+        "displayName": "Electric Blue"
+      },
+      "cyan": {
+        "role": "secondary",
+        "displayName": "Holographic Cyan"
+      },
+      "cyan-bright": {
+        "role": "highlight",
+        "displayName": "Cyan Highlight"
+      },
+      "white": {
+        "role": "text",
+        "displayName": "System White"
+      },
+      "soft-blue": {
+        "role": "text-muted",
+        "displayName": "Soft Blue"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Oxanium",
+        "purpose": "Bold system titles and character name."
+      },
+      "body": {
+        "displayName": "Chakra Petch",
+        "purpose": "Skill names and descriptions."
+      },
+      "label": {
+        "displayName": "Noto Sans Mono",
+        "purpose": "Technical metadata and system messages."
+      }
+    },
+    "shadows": [
+      {
+        "name": "holo-emission",
+        "value": "drop-shadow(0 0 14px rgba(54, 204, 255, 0.26))",
+        "purpose": "Cyan light emitted by chamfered borders."
+      },
+      {
+        "name": "holo-lift",
+        "value": "drop-shadow(0 16px 34px rgba(0, 6, 22, 0.72))",
+        "purpose": "Dark structural depth under each system window."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Materialization and interactive state transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "980px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "compact",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "System Button",
+      "kind": "button",
+      "refersTo": "system-button",
+      "description": "Angular action control that opens the attribute archive.",
+      "html": "<button class=\"ds-system-button\" type=\"button\">[ OPEN STATUS WINDOW ]</button>",
+      "css": ".ds-system-button { padding: 12px 24px; border: 1px solid #b2f6ff; background: linear-gradient(135deg, rgba(14,92,210,.62), rgba(6,38,104,.85)); color: #f2fbff; font-family: Oxanium, sans-serif; font-weight: 700; letter-spacing: .1em; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); } .ds-system-button:hover { background: linear-gradient(135deg, rgba(22,118,235,.62), rgba(10,56,142,.85)); } .ds-system-button:focus-visible { outline: none; box-shadow: inset 0 0 0 2px #f2fbff; }"
+    },
+    {
+      "name": "Skill Trigger",
+      "kind": "custom",
+      "refersTo": "skill-trigger",
+      "description": "Chamfered attribute row revealing a factual skill description on hover, focus, or tap.",
+      "html": "<button class=\"ds-skill-trigger\" type=\"button\" aria-expanded=\"false\">HTML5 [ EQUIPPED ]</button>",
+      "css": ".ds-skill-trigger { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid rgba(70,200,255,.3); background: linear-gradient(90deg, rgba(14,72,162,.4), rgba(6,30,76,.22)); color: #f2fbff; font-family: Chakra Petch, sans-serif; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); } .ds-skill-trigger:hover, .ds-skill-trigger:focus-visible { border-color: #46e0ff; background: linear-gradient(90deg, rgba(20,96,196,.36), rgba(10,46,108,.3)); box-shadow: inset 0 0 0 2px rgba(178,246,255,.4); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Holographic System Window",
+    "overview": "A single-surface developer portfolio that presents skills as an RPG character status window. The visual world is drawn entirely in CSS, HTML, and authored SVG: electric-blue translucent glass, nested chamfered cyan outlines, small window-control glyphs, HUD corner marks, boot-log strips, and floating system notifications. It is an original interface design language, not a reproduction of manhwa characters or illustrations.",
+    "keyCharacteristics": [
+      "Four-corner chamfers with nested cyan outlines",
+      "Translucent electric-blue surfaces on a deep navy void",
+      "Bold white Oxanium system titles with tracked monospace metadata",
+      "Non-numeric skill status indicators with no proficiency claims"
+    ],
+    "rules": [],
+    "dos": [
+      "Keep factual claims limited to the supplied character data and skill categories; status pips are decoration, never proficiency percentages.",
+      "Preserve reduced-motion support, keyboard focus rings, and touch-friendly targets."
+    ],
+    "donts": [
+      "Add generic skill badges, circular percentage charts, or rounded card grids.",
+      "Increase glow until body text loses contrast, or hide content from non-JS visitors."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "e77416abdbacafe0c6da69d53f5633836a7180ca561543b802f4b861b19ed75a"
+  }
+}
