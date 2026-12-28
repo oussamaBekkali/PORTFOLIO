@@ -17,6 +17,7 @@
     createBootLog,
     createCharacterWindow,
     createNotification,
+    mountDalbi,
   } = window.Portfolio;
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -24,6 +25,7 @@
   const activeEntrances = new Set();
   let motionOverride = null; // null = follow OS preference; true/false = explicit user choice
   let entranceFailsafeTimer;
+  let dalbi = null;
 
   const EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';
   const REST_GLOW =
@@ -136,13 +138,17 @@
       if (announcer) {
         announcer.textContent = isMotionEnabled() ? 'Decorative system motion enabled.' : 'Decorative system motion paused.';
       }
+      if (dalbi) dalbi.notify('motion-toggle', { enabled: isMotionEnabled() });
     });
     syncMotionPreference();
   }
 
   if (typeof prefersReducedMotion.addEventListener === 'function') {
     prefersReducedMotion.addEventListener('change', () => {
-      if (motionOverride === null) syncMotionPreference();
+      if (motionOverride === null) {
+        syncMotionPreference();
+        if (dalbi) dalbi.syncMotionState();
+      }
     });
   }
 
@@ -161,7 +167,7 @@
     const panels = attributeGroups.map((group, index) => {
       const panel = createAttributePanel(group);
       panel.root.style.setProperty('--panel-index', String(index + 1));
-      wireSkillItems(panel.skillRefs);
+      wireSkillItems(panel.skillRefs, group);
       return panel.root;
     });
     attributesMount.replaceChildren(...panels);
@@ -170,6 +176,16 @@
     wireExternalLinks();
     wireMotionToggle();
     wireMaterialization();
+
+    if (typeof mountDalbi === 'function') {
+      const announcer = document.getElementById('system-announcer');
+      dalbi = mountDalbi({
+        isMotionEnabled,
+        announce: (msg) => {
+          if (announcer) announcer.textContent = msg;
+        },
+      });
+    }
   }
 
   function setSkillDetail(ref, visible) {
@@ -183,9 +199,10 @@
     }
   }
 
-  function wireSkillItems(refs) {
-    for (const ref of refs) {
+  function wireSkillItems(refs, group) {
+    refs.forEach((ref, index) => {
       const { item, trigger } = ref;
+      const skill = group?.skills?.[index];
       const isPinned = () => item.classList.contains('is-pinned');
 
       trigger.addEventListener('click', () => {
@@ -193,6 +210,9 @@
         suppressedTriggers.delete(trigger);
         item.classList.toggle('is-pinned', nextPinned);
         setSkillDetail(ref, nextPinned);
+        if (nextPinned && dalbi && skill) {
+          dalbi.notify('skill', { skillName: skill.name, groupId: group.id, status: skill.status });
+        }
       });
 
       trigger.addEventListener('focus', () => {
@@ -215,7 +235,7 @@
           setSkillDetail(ref, false);
         }
       });
-    }
+    });
   }
 
   function wireStatusButton(button) {
@@ -250,6 +270,7 @@
         attributes.scrollIntoView({ block: 'start' });
       }
       attributes.focus({ preventScroll: true });
+      if (dalbi) dalbi.notify('status-open');
     });
   }
 
@@ -296,6 +317,13 @@
     const byLabel = Object.fromEntries(externalLinks.map((link) => [link.label, link.href]));
     if (github && byLabel['GITHUB / @OUSSAMABEKKALI']) github.href = byLabel['GITHUB / @OUSSAMABEKKALI'];
     if (linkedin && byLabel['LINKEDIN / OUSSAMA BEKKALI']) linkedin.href = byLabel['LINKEDIN / OUSSAMA BEKKALI'];
+    for (const link of [github, linkedin]) {
+      if (link) {
+        link.addEventListener('click', () => {
+          if (dalbi) dalbi.notify('contact-link', { label: link.textContent });
+        });
+      }
+    }
   }
 
   document.addEventListener('keydown', (event) => {

@@ -1,0 +1,418 @@
+/* ── Dalbi — Animated Portfolio Companion ─────────────────────────── */
+
+.dalbi-companion {
+  --dalbi-scroll-y: 0px;
+  --dalbi-scale: 2;
+  --dalbi-bubble-cut: 10px;
+  position: fixed;
+  right: clamp(12px, 2.2vw, 28px);
+  bottom: clamp(14px, 2.4vh, 26px);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  transform: translate3d(0, var(--dalbi-scroll-y), 0);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.dalbi-companion * {
+  box-sizing: border-box;
+}
+
+.dalbi-companion [hidden] {
+  display: none !important;
+}
+
+/* ── Manga-inspired angular speech bubble ─────────────────────────── */
+
+.dalbi-bubble {
+  position: relative;
+  width: max-content;
+  max-width: min(270px, calc(100vw - 32px));
+  margin-right: 6px;
+  margin-bottom: 4px;
+  pointer-events: auto;
+  cursor: pointer;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.72));
+  transform-origin: bottom right;
+  animation: dalbi-bubble-in 180ms var(--ease-out) both;
+}
+
+.dalbi-companion.is-static .dalbi-bubble {
+  animation: none;
+}
+
+/* Outer white crisp chamfered border layer */
+.dalbi-bubble__frame {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  clip-path: polygon(
+    var(--dalbi-bubble-cut) 0,
+    100% 0,
+    100% calc(100% - var(--dalbi-bubble-cut)),
+    calc(100% - var(--dalbi-bubble-cut)) 100%,
+    0 100%,
+    0 var(--dalbi-bubble-cut)
+  );
+  z-index: 0;
+}
+
+/* Inner pure-black fill inset 1.5px so angled corners keep crisp white border */
+.dalbi-bubble__frame::after {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: #000000;
+  clip-path: polygon(
+    calc(var(--dalbi-bubble-cut) - 0.5px) 0,
+    100% 0,
+    100% calc(100% - var(--dalbi-bubble-cut) + 0.5px),
+    calc(100% - var(--dalbi-bubble-cut) + 0.5px) 100%,
+    0 100%,
+    0 calc(var(--dalbi-bubble-cut) - 0.5px)
+  );
+}
+
+.dalbi-bubble__inner {
+  position: relative;
+  z-index: 1;
+  padding: 9px 12px 11px;
+}
+
+.dalbi-bubble__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.dalbi-bubble__speaker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ffb8d8;
+  white-space: nowrap;
+}
+
+.dalbi-bubble__close {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin: -4px -4px -4px 0;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+}
+.dalbi-bubble__close:hover,
+.dalbi-bubble__close:focus-visible {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+.dalbi-bubble__close:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 2px;
+}
+
+.dalbi-bubble__text {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #ffffff;
+  min-height: 1.4em;
+  overflow-wrap: break-word;
+}
+
+.dalbi-bubble[data-accent="pink"] .dalbi-bubble__text {
+  color: #ffe6f1;
+}
+
+.dalbi-bubble.is-typing .dalbi-bubble__text::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 0.9em;
+  margin-left: 3px;
+  vertical-align: -1px;
+  background: #ffb8d8;
+  animation: dalbi-caret 560ms steps(2, start) infinite;
+}
+
+/* Crisp angular pointer aimed down toward Dalbi */
+.dalbi-bubble__tail {
+  position: absolute;
+  right: 34px;
+  bottom: -9px;
+  width: 12px;
+  height: 10px;
+  background: #ffffff;
+  clip-path: polygon(0 0, 100% 0, 72% 100%);
+  z-index: 2;
+}
+.dalbi-bubble__tail::after {
+  content: "";
+  position: absolute;
+  inset: -1px 1.8px 2px 1.8px;
+  background: #000000;
+  clip-path: polygon(0 0, 100% 0, 70% 100%);
+}
+
+/* ── Dock (sprite + compact controls below) ───────────────────────── */
+
+.dalbi-dock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.dalbi-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  pointer-events: auto;
+  opacity: 0.72;
+  transition: opacity var(--dur-fast) var(--ease-out);
+}
+.dalbi-companion:hover .dalbi-controls,
+.dalbi-companion:focus-within .dalbi-controls,
+.dalbi-companion.is-muted .dalbi-controls {
+  opacity: 1;
+}
+
+.dalbi-ctrl {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.48);
+  background: rgba(0, 0, 0, 0.9);
+  color: #ffffff;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.dalbi-ctrl:hover {
+  background: #000000;
+  border-color: var(--cyan-bright);
+  color: var(--cyan-bright);
+}
+.dalbi-ctrl[aria-pressed="true"] {
+  border-color: #ffb8d8;
+  color: #ffb8d8;
+}
+.dalbi-ctrl:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 2px;
+}
+
+/* ── Sprite viewport (crisp integer-scaled pixel art) ─────────────── */
+
+.dalbi-sprite-btn {
+  display: grid;
+  place-items: center;
+  width: calc(48px * var(--dalbi-scale));
+  height: calc(48px * var(--dalbi-scale));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  border-radius: 0;
+  filter: drop-shadow(0 8px 14px rgba(0, 4, 18, 0.72));
+  transition: filter var(--dur-fast) var(--ease-out);
+}
+
+.dalbi-sprite-btn:hover {
+  filter: drop-shadow(0 0 10px rgba(70, 224, 255, 0.48)) drop-shadow(0 8px 16px rgba(0, 4, 18, 0.78));
+}
+
+.dalbi-sprite-btn:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 4px;
+}
+
+.dalbi-float {
+  display: block;
+  width: 48px;
+  height: 48px;
+  will-change: transform;
+}
+
+.motion-enabled .dalbi-companion:not(.is-static):not(.is-sleeping) .dalbi-float {
+  animation: dalbi-float 3.2s ease-in-out infinite;
+}
+
+.motion-enabled .dalbi-companion.is-sleeping:not(.is-static) .dalbi-float {
+  animation: dalbi-breathe 4.4s ease-in-out infinite;
+}
+
+.dalbi-scale {
+  display: block;
+  width: 48px;
+  height: 48px;
+  transform: scale(var(--dalbi-scale));
+  transform-origin: center center;
+}
+
+.dalbi-companion:not(.is-static) .dalbi-scale.is-reacting {
+  animation: dalbi-pop 220ms var(--ease-out);
+}
+
+.dalbi-viewport {
+  display: block;
+  position: relative;
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.dalbi-sheet {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  max-height: none;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* ── Minimized restore pill ───────────────────────────────────────── */
+
+.dalbi-restore {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid #ffffff;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.72);
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.dalbi-restore:hover,
+.dalbi-restore:focus-visible {
+  border-color: #ffb8d8;
+  color: #ffb8d8;
+}
+.dalbi-restore:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 2px;
+}
+.dalbi-restore__dot {
+  width: 7px;
+  height: 7px;
+  background: #46e0ff;
+  transform: rotate(45deg);
+  box-shadow: 0 0 8px rgba(70, 224, 255, 0.85);
+}
+
+/* ── Animations ───────────────────────────────────────────────────── */
+
+@keyframes dalbi-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -6px, 0); }
+}
+
+@keyframes dalbi-breathe {
+  0%, 100% { transform: translate3d(0, 2px, 0); }
+  50% { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes dalbi-pop {
+  0% { transform: scale(var(--dalbi-scale)); }
+  45% { transform: scale(calc(var(--dalbi-scale) * 1.07), calc(var(--dalbi-scale) * 0.94)); }
+  100% { transform: scale(var(--dalbi-scale)); }
+}
+
+@keyframes dalbi-bubble-in {
+  from { opacity: 0; transform: translate3d(0, 6px, 0) scale(0.96); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes dalbi-caret {
+  to { opacity: 0; }
+}
+
+/* ── Responsive ───────────────────────────────────────────────────── */
+
+@media (max-width: 700px) {
+  .dalbi-companion {
+    /* Stay integer-ish / crisp without obscuring mobile cards */
+    --dalbi-scale: 1.5;
+    right: 10px;
+    bottom: 10px;
+    gap: 6px;
+  }
+  .dalbi-bubble {
+    max-width: min(230px, calc(100vw - 24px));
+    margin-right: 2px;
+  }
+  .dalbi-bubble__text {
+    font-size: 0.8rem;
+  }
+  .dalbi-bubble__tail {
+    right: 26px;
+  }
+  .dalbi-controls {
+    opacity: 1;
+  }
+  .dalbi-ctrl {
+    width: 30px;
+    height: 30px;
+  }
+  /* Reserve clear breathing room at the very bottom so footer stays clickable */
+  .system-footer {
+    padding-bottom: 124px;
+  }
+}
+
+@media (min-width: 1360px) {
+  .dalbi-companion {
+    right: max(18px, calc((100vw - var(--stage-max)) / 2 - 116px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dalbi-companion,
+  .dalbi-float,
+  .dalbi-scale,
+  .dalbi-bubble {
+    animation: none !important;
+    transition: none !important;
+  }
+}
