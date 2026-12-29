@@ -10,7 +10,7 @@
   const Portfolio = (window.Portfolio = window.Portfolio || {});
 
   Portfolio.systemConfig = {
-    title: 'CHARACTER STATUS',
+    title: 'FULL STACK DEVELOPER',
   };
 
   Portfolio.character = {
@@ -46,10 +46,10 @@
       code: 'ATB-FE',
       span: 'wide',
       skills: [
-        { name: 'HTML5', icon: 'html', status: 'equipped', description: 'Semantic markup and accessible document structure for the web.' },
-        { name: 'CSS3', icon: 'css', status: 'equipped', description: 'Responsive layouts, visual systems, and motion on the web.' },
-        { name: 'JavaScript', icon: 'javascript', status: 'equipped', description: 'Interactive behavior and application logic across browser and runtime.' },
-        { name: 'Tailwind CSS', icon: 'tailwind', status: 'equipped', description: 'Utility-first styling for composable, consistent interfaces.' },
+        { name: 'HTML5', icon: 'html', status: 'equipped', description: 'Structuring web pages with semantic elements and accessible document landmarks.' },
+        { name: 'CSS3', icon: 'css', status: 'equipped', description: 'Building responsive layouts, visual systems, and motion for the web.' },
+        { name: 'JavaScript', icon: 'javascript', status: 'equipped', description: 'Adding interactive browser behavior and application logic.' },
+        { name: 'Tailwind CSS', icon: 'tailwind', status: 'equipped', description: 'Composing consistent interfaces with utility-first styling.' },
       ],
     },
     {
@@ -58,9 +58,9 @@
       code: 'ATB-BE',
       span: 'narrow',
       skills: [
-        { name: 'PHP', icon: 'php', status: 'equipped', description: 'Server-side language powering dynamic web applications.' },
-        { name: 'Laravel', icon: 'laravel', status: 'equipped', description: 'PHP framework for structured applications, routing, and APIs.' },
-        { name: 'WordPress', icon: 'wordpress', status: 'equipped', description: 'Content management platform and theme/plugin development.' },
+        { name: 'PHP', icon: 'php', status: 'equipped', description: 'Using a server-side language to build dynamic web applications.' },
+        { name: 'Laravel', icon: 'laravel', status: 'equipped', description: 'Structuring PHP applications with routing and API support.' },
+        { name: 'WordPress', icon: 'wordpress', status: 'equipped', description: 'Working with a content platform, including theme and plugin development.' },
       ],
     },
     {
@@ -69,7 +69,7 @@
       code: 'ATB-DB',
       span: 'third',
       skills: [
-        { name: 'MySQL', icon: 'mysql', status: 'equipped', description: 'Relational database design and structured queries.' },
+        { name: 'MySQL', icon: 'mysql', status: 'equipped', description: 'Organizing relational data and working with structured queries.' },
       ],
     },
     {
@@ -78,11 +78,11 @@
       code: 'ATB-TL',
       span: 'two-thirds',
       skills: [
-        { name: 'AI Prompt Engineering', icon: 'prompt', status: 'equipped', description: 'Designing precise instructions and structured workflows for language models.' },
-        { name: 'AI Agents', icon: 'agents', status: 'equipped', description: 'Building tool-using agents and multi-step automated tasks.' },
-        { name: 'Git', icon: 'git', status: 'equipped', description: 'Version control, branching, and collaborative change history.' },
-        { name: 'GitHub', icon: 'github', status: 'equipped', description: 'Repository hosting, pull requests, and project collaboration.' },
-        { name: 'VS Code', icon: 'vscode', status: 'equipped', description: 'Code editor and integrated development workspace.' },
+        { name: 'AI Prompt Engineering', icon: 'prompt', status: 'equipped', description: 'Writing precise instructions and workflows for language-model tasks.' },
+        { name: 'AI Agents', icon: 'agents', status: 'equipped', description: 'Designing tool-using agents and multi-step task flows.' },
+        { name: 'Git', icon: 'git', status: 'equipped', description: 'Tracking code changes with version control and branching.' },
+        { name: 'GitHub', icon: 'github', status: 'equipped', description: 'Hosting repositories and collaborating through pull requests.' },
+        { name: 'VS Code', icon: 'vscode', status: 'equipped', description: 'Working in a code editor and integrated development workspace.' },
       ],
     },
     {
@@ -92,9 +92,9 @@
       span: 'full',
       variant: 'in-progress',
       skills: [
-        { name: 'TypeScript', icon: 'typescript', status: 'acquiring', description: 'Adding static typing to JavaScript applications.' },
-        { name: 'Advanced Laravel', icon: 'laravel', status: 'acquiring', description: 'Deepening work with Laravel architecture and advanced patterns.' },
-        { name: 'Mobile Application Development', icon: 'mobile', status: 'acquiring', description: 'Building native and cross-platform mobile experiences.' },
+        { name: 'TypeScript', icon: 'typescript', status: 'acquiring', description: 'Learning to add static types to JavaScript applications.' },
+        { name: 'Advanced Laravel', icon: 'laravel', status: 'acquiring', description: 'Learning advanced Laravel architecture and application patterns.' },
+        { name: 'Mobile Application Development', icon: 'mobile', status: 'acquiring', description: 'Learning to build native and cross-platform mobile applications.' },
       ],
     },
   ];
