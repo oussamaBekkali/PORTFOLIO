@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio-brown-eight-46\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://oussama-bekkali.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
