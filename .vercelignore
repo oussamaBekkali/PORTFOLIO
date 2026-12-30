@@ -1,0 +1,11 @@
+# Keep non-site files out of the public deployment.
+# They stay in the GitHub repo, but are not served on the domain.
+.opencode
+.impeccable
+cinematic-film
+scripts
+DESIGN.md
+PRODUCT.md
+README.md
+.gitignore
+.vercelignore
