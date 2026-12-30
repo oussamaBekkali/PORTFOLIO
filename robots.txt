@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-brown-eight-46.vercel.app/sitemap.xml
+Sitemap: https://oussama-bekkali.vercel.app/sitemap.xml
