@@ -158,11 +158,16 @@
     const characterMount = document.getElementById('character-mount');
     const attributesMount = document.getElementById('attributes-mount');
 
-    bootMount.replaceChildren(createBootLog(bootMessages));
-    noteMount.replaceChildren(...notifications.map((note, index) => createNotification(note, index)));
+    // Channel hero (components/channel.js) replaced the boot log, floating
+    // notifications and holo character window; mounts may be absent.
+    if (bootMount) bootMount.replaceChildren(createBootLog(bootMessages));
+    if (noteMount) noteMount.replaceChildren(...notifications.map((note, index) => createNotification(note, index)));
 
-    const characterWindow = createCharacterWindow(character, systemConfig);
-    characterMount.replaceChildren(characterWindow.root);
+    let characterWindow = null;
+    if (characterMount) {
+      characterWindow = createCharacterWindow(character, systemConfig);
+      characterMount.replaceChildren(characterWindow.root);
+    }
 
     const panels = attributeGroups.map((group, index) => {
       const panel = createAttributePanel(group);
@@ -172,20 +177,13 @@
     });
     attributesMount.replaceChildren(...panels);
 
-    wireStatusButton(characterWindow.action);
+    if (characterWindow) wireStatusButton(characterWindow.action);
     wireExternalLinks();
     wireMotionToggle();
     wireMaterialization();
 
-    if (typeof mountDalbi === 'function') {
-      const announcer = document.getElementById('system-announcer');
-      dalbi = mountDalbi({
-        isMotionEnabled,
-        announce: (msg) => {
-          if (announcer) announcer.textContent = msg;
-        },
-      });
-    }
+    // Dalbi now hosts the channel hero (components/channel.js);
+    // the floating companion is retired to avoid two Dalbis.
   }
 
   function setSkillDetail(ref, visible) {

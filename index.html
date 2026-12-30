@@ -87,6 +87,7 @@
     <link rel="stylesheet" href="styles/tokens.css" />
     <link rel="stylesheet" href="styles/system.css" />
     <link rel="stylesheet" href="styles/dalbi.css" />
+    <link rel="stylesheet" href="styles/channel.css" />
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -94,7 +95,7 @@
     <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#character-status">Skip to character status</a>
+    <a class="skip-link" href="#attributes">Skip to skills and projects</a>
 
     <div class="ambient" aria-hidden="true">
       <div class="ambient__grid"></div>
@@ -104,20 +105,172 @@
       <div class="ambient__reticle ambient__reticle--br"></div>
     </div>
 
-    <main class="system-stage" id="skills">
-      <div id="boot-log-mount"><!-- fallback:start:boot -->
-    <div class="boot-log" aria-hidden="true"><span class="boot-line" style="--boot-delay: 0s;">[ SYSTEM INITIALIZED ]</span><span class="boot-line" style="--boot-delay: 0.12s;">DEVELOPER PROFILE DETECTED</span><span class="boot-line" style="--boot-delay: 0.24s;">[ CHARACTER INFORMATION LOADED ]</span><span class="boot-line" style="--boot-delay: 0.36s;">NEW SKILLS ARE BEING ACQUIRED...</span></div>
-    <!-- fallback:end:boot --></div>
+    <div class="channel" id="channel-top">
+<header>
+  <a class="logo" href="#channel-top" aria-label="Oussama Bekkali, home"><b>OB</b><span>CHANNEL #OB-001</span></a>
+  <nav aria-label="Status window">
+    <button data-open="0">CHARACTER</button>
+    <button data-open="1">STACK</button>
+    <button data-open="2">SKILLS</button>
+    <button data-open="3">QUESTS</button>
+    <a href="https://github.com/oussamaBekkali" rel="noopener">GITHUB ↗</a>
+  </nav>
+</header>
 
-      <div class="stage-shell">
-        <div id="notifications-mount"><!-- fallback:start:notes -->
-    <div class="float-note float-note--left" aria-hidden="true" style="--note-delay: 0s;"><span class="float-note__bar" aria-hidden="true"></span><span class="float-note__text">[ SYSTEM ] SKILL DATABASE LOADED</span></div><div class="float-note float-note--right" aria-hidden="true" style="--note-delay: 0.9s;"><span class="float-note__bar" aria-hidden="true"></span><span class="float-note__text">[ SYSTEM ] NEW KNOWLEDGE DETECTED</span></div><div class="float-note float-note--bottom" aria-hidden="true" style="--note-delay: 1.8s;"><span class="float-note__bar" aria-hidden="true"></span><span class="float-note__text">[ SYSTEM ] DEVELOPMENT MODE ACTIVE</span></div>
-    <!-- fallback:end:notes --></div>
-        <div id="character-mount"><!-- fallback:start:character -->
-  <section class="holo-window holo-window--hero" id="character-status" tabindex="-1" aria-labelledby="character-status-title"><div class="holo-frame" aria-hidden="true"><div class="holo-border holo-border--outer"></div><div class="holo-border holo-border--inner"></div><div class="holo-border holo-border--mid"></div><div class="holo-border holo-border--mid-cut"></div><div class="holo-surface"></div><div class="holo-scan"></div></div><div class="holo-content"><header class="holo-titlebar"><div class="holo-titlebar__group"><span class="holo-titlebar__glyph" aria-hidden="true"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false" class="diamond-mark"><path d="M6 1L11 6L6 11L1 6Z" fill="currentColor"></path></svg></span><h1 class="holo-title" id="character-status-title">[ FULL STACK DEVELOPER ]</h1></div><div class="holo-titlebar__meta"><span class="holo-code" translate="no">ID // DEV-OB-001</span><span class="window-controls" aria-hidden="true"><span class="window-control window-control--minimize"><svg viewBox="0 0 13 13" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 7h8"></path></svg></span><span class="window-control window-control--maximize"><svg viewBox="0 0 13 13" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 3.5h6v6h-6z"></path></svg></span><span class="window-control window-control--close"><svg viewBox="0 0 13 13" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 3l7 7M10 3l-7 7"></path></svg></span></span></div></header><div class="character-body"><div class="character-identity"><div class="identity-seal" aria-hidden="true"><svg viewBox="0 0 120 120" class="identity-seal__svg" aria-hidden="true" focusable="false"><polygon points="60,4 108,30 108,90 60,116 12,90 12,30" class="seal-ring seal-ring--outer"></polygon><polygon points="60,14 99,36 99,84 60,106 21,84 21,36" class="seal-ring seal-ring--inner"></polygon><path d="M60 2v12M60 106v12M10 30l12 7M98 83l12 7M10 90l12-7M98 37l12-7" class="seal-ticks"></path><circle cx="60" cy="60" r="31" class="seal-circle"></circle><text x="60" y="68" text-anchor="middle" class="seal-initials">OB</text></svg></div><div class="character-name-block"><p class="character-eyebrow"><span class="character-sysmsg">[ SYSTEM MESSAGE ]</span> CHARACTER DETECTED</p><p class="character-name" translate="no"><span class="name-line">Oussama</span> <span class="name-line">Bekkali</span></p><p class="character-class">CLASS: <strong>FULL STACK DEVELOPER</strong></p></div></div><dl class="character-stats"><div class="stat-row"><dt>SPECIALIZATION</dt><dd>WEB &amp; MOBILE DEVELOPMENT</dd></div><div class="stat-row"><dt>CURRENT OBJECTIVE</dt><dd>BUILDING DIGITAL EXPERIENCES</dd></div><div class="stat-row"><dt>STATUS</dt><dd><span class="status-dot" aria-hidden="true"></span>ACTIVE</dd></div></dl></div><div class="character-commandbar"><p class="commandbar-hint">ATTRIBUTE ARCHIVE // 5 CATEGORIES REGISTERED</p><a class="system-button" href="#attributes">[ OPEN STATUS WINDOW ]</a></div></div></section>
-  <!-- fallback:end:character --></div>
+<div class="hero">
+  <svg class="constellation" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <polyline points="90,150 240,90 390,190 560,110 760,210"/>
+    <polyline points="1050,120 1210,220 1330,130"/>
+    <circle cx="90" cy="150" r="3"/><circle cx="240" cy="90" r="4"/><circle cx="390" cy="190" r="3"/>
+    <circle cx="560" cy="110" r="4"/><circle cx="760" cy="210" r="3"/><circle cx="1050" cy="120" r="3"/>
+    <circle cx="1210" cy="220" r="4"/><circle cx="1330" cy="130" r="3"/>
+  </svg>
+
+  <div class="stage" id="ch-stage">
+    <div class="giant" aria-hidden="true">BEKKALI</div>
+    <div class="halo" aria-hidden="true"></div>
+    <img class="ring" data-ch-asset="ring" alt="" aria-hidden="true">
+    <div class="character" id="ch-character" tabindex="0" role="slider" aria-label="Oussama's character. Drag, or use left and right arrow keys, to rotate him." aria-valuemin="-22" aria-valuemax="22" aria-valuenow="0">
+      <img data-ch-asset="character" alt="Illustrated Oussama Bekkali in a long navy coat with cyan trim, hands in pockets">
+      <img class="blink" id="ch-blink" data-ch-asset="blink" alt="" aria-hidden="true">
+    </div>
+    <div class="scan" id="ch-scan" aria-hidden="true"></div>
+    <p class="hint" id="ch-hint">[ DRAG TO ROTATE ]</p>
+
+    <div class="dalbi-wrap">
+      <div class="bubble" id="ch-bubble" aria-live="polite">
+        <small>[ CHANNEL #OB-001 · HOST: DALBI ]</small>
+        <span id="ch-dalbiLine">Welcome to the channel, constellation.</span>
       </div>
+      <button class="dalbi" id="ch-dalbi" aria-label="Dalbi the dokkaebi host. Activate to open the status window."></button>
+    </div>
+  </div>
 
+  <div class="intro">
+    <p class="kicker">[ STAR STREAM · INCARNATION DETECTED ]</p>
+    <h1>Oussama <span>Bekkali</span></h1>
+    <p class="class">CLASS: FULL-STACK DEVELOPER</p>
+    <p class="lede">I build web applications with <strong>PHP, Laravel and JavaScript</strong> — and I'm currently training in <strong>mobile development at Solicode</strong>, levelling up TypeScript and advanced Laravel along the way.</p>
+    <ul class="meta">
+      <li>STATUS <b>ACTIVE</b></li>
+      <li>TRAINING <b>SOLICODE · MOBILE</b></li>
+      <li>SPONSOR <b>NONE — SELF-BUILT</b></li>
+    </ul>
+    <div class="cta-row">
+      <button class="btn" id="ch-openBtn">[ OPEN STATUS WINDOW ]</button>
+      <button class="btn ghost" data-open="3">[ VIEW QUESTS ]</button>
+    </div>
+    <div class="social">
+      <a href="https://github.com/oussamaBekkali" rel="noopener">GITHUB ↗</a>
+      <a href="https://www.linkedin.com/in/oussama-bekkali-427254416" rel="noopener">LINKEDIN ↗</a>
+      <a href="#attributes">SKIP THE GAME ↓</a>
+    </div>
+  </div>
+
+  <section class="window" id="ch-window" role="dialog" aria-modal="false" aria-labelledby="ch-winTitle" aria-hidden="true">
+    <div class="win-head">
+      <div>
+        <h2 id="ch-winTitle">[ ATTRIBUTE WINDOW ]</h2>
+        <span class="chan">INCARNATION: OUSSAMA BEKKALI · ID // DEV-OB-001</span>
+      </div>
+      <button class="close" id="ch-closeBtn" aria-label="Close status window">✕</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Status pages">
+      <button role="tab" data-page="0" aria-selected="true">01 CHARACTER</button>
+      <button role="tab" data-page="1" aria-selected="false">02 STACK</button>
+      <button role="tab" data-page="2" aria-selected="false">03 SKILLS</button>
+      <button role="tab" data-page="3" aria-selected="false">04 QUESTS</button>
+    </div>
+    <div class="pages" id="ch-pages">
+      <article class="page active" aria-label="Character">
+        <h3>[ INCARNATION ]</h3>
+        <dl class="rows">
+          <div><dt>NAME</dt><dd>Oussama Bekkali</dd></div>
+          <div><dt>CLASS</dt><dd>Full-Stack Developer</dd></div>
+          <div><dt>PERSONAL ATTRIBUTE</dt><dd>Builder of digital experiences</dd></div>
+          <div><dt>CONSTELLATION SPONSOR</dt><dd>None — self-sponsored</dd></div>
+          <div><dt>CURRENT SCENARIO</dt><dd>Mobile development training, Solicode</dd></div>
+          <div><dt>STATUS</dt><dd>Active</dd></div>
+        </dl>
+        <h3 style="margin-top:1.3rem">[ OVERALL STATS ]</h3>
+        <dl class="rows">
+          <div><dt>AGILITY</dt><dd>Frontend — HTML · CSS · JavaScript</dd></div>
+          <div><dt>STRENGTH</dt><dd>Backend — PHP · Laravel · WordPress</dd></div>
+          <div><dt>STAMINA</dt><dd>Database — MySQL</dd></div>
+          <div><dt>MAGIC</dt><dd>AI prompting &amp; agents</dd></div>
+        </dl>
+        <p class="note">Stats are flavour, not measurements. No proficiency percentages are claimed anywhere on this page — only what is equipped, and what is being acquired.</p>
+      </article>
+
+      <article class="page" aria-label="Stack">
+        <h3>[ EQUIPPED STACK ]</h3>
+        <div class="group"><h4>FRONTEND</h4><ul class="chips">
+          <li>HTML5<small>EQUIPPED</small></li><li>CSS3<small>EQUIPPED</small></li>
+          <li>JavaScript<small>EQUIPPED</small></li><li>Tailwind CSS<small>EQUIPPED</small></li></ul></div>
+        <div class="group"><h4>BACKEND</h4><ul class="chips">
+          <li>PHP<small>EQUIPPED</small></li><li>Laravel<small>EQUIPPED</small></li>
+          <li>WordPress<small>EQUIPPED</small></li></ul></div>
+        <div class="group"><h4>DATABASE</h4><ul class="chips">
+          <li>MySQL<small>EQUIPPED</small></li></ul></div>
+        <div class="group"><h4>TOOLS &amp; AI</h4><ul class="chips">
+          <li>Git<small>EQUIPPED</small></li><li>GitHub<small>EQUIPPED</small></li>
+          <li>VS Code<small>EQUIPPED</small></li><li>AI Prompt Engineering<small>EQUIPPED</small></li>
+          <li>AI Agents<small>EQUIPPED</small></li></ul></div>
+        <div class="group"><h4>ACQUIRING</h4><ul class="chips">
+          <li class="acquiring">TypeScript<small>ACQUIRING</small></li>
+          <li class="acquiring">Advanced Laravel<small>ACQUIRING</small></li>
+          <li class="acquiring">Mobile Development<small>ACQUIRING · SOLICODE</small></li></ul></div>
+      </article>
+
+      <article class="page" aria-label="Skills">
+        <h3>[ EXCLUSIVE SKILLS ]</h3>
+        <div class="skill"><span class="glyph">FE</span><div><b>Responsive interface building</b>
+          <p>Semantic, accessible pages and responsive layouts with motion. <em>HTML · CSS · JavaScript · Tailwind</em></p></div></div>
+        <div class="skill"><span class="glyph">BE</span><div><b>Web application development</b>
+          <p>Dynamic applications with routing and API support. <em>PHP · Laravel</em></p></div></div>
+        <div class="skill"><span class="glyph">WP</span><div><b>WordPress development</b>
+          <p>Working with the platform, including theme and plugin development. <em>WordPress · PHP</em></p></div></div>
+        <div class="skill"><span class="glyph">DB</span><div><b>Relational data modelling</b>
+          <p>Organising relational data and structured queries. <em>MySQL</em></p></div></div>
+        <div class="skill"><span class="glyph">AI</span><div><b>AI agent workflows</b>
+          <p>Precise prompting and tool-using, multi-step agent flows. <em>Prompt engineering · AI agents</em></p></div></div>
+        <p class="note">Currently acquiring: TypeScript, advanced Laravel architecture, and mobile application development at Solicode.</p>
+      </article>
+
+      <article class="page" aria-label="Quests">
+        <h3>[ MAIN SCENARIOS ]</h3>
+        <a class="quest" href="https://github.com/oussamaBekkali/pfr_projet_fil_rouge" rel="noopener">
+          <span class="qtop"><span>MAIN SCENARIO #1</span><span class="reward">REWARD: PROOF OF WORK</span></span>
+          <b>BorrowLoop</b><p>Laravel campus tool-sharing app with borrowing, returns and maintenance workflows.</p>
+          <p class="stack">LARAVEL · PHP · MYSQL ↗</p></a>
+        <a class="quest" href="https://github.com/oussamaBekkali/Git_PHP" rel="noopener">
+          <span class="qtop"><span>MAIN SCENARIO #2</span><span class="reward">LEARNING QUEST</span></span>
+          <b>MyGit</b><p>Git internals explored in PHP: repository initialization, object hashing and staging.</p>
+          <p class="stack">PHP · GIT INTERNALS ↗</p></a>
+        <a class="quest" href="https://github.com/oussamaBekkali/Projet_technique" rel="noopener">
+          <span class="qtop"><span>MAIN SCENARIO #3</span><span class="reward">PROTOTYPE</span></span>
+          <b>Task Tracker</b><p>PHP, HTML and JavaScript prototype for task statuses and developer assignments.</p>
+          <p class="stack">PHP · HTML · JAVASCRIPT ↗</p></a>
+        <a class="quest" href="#attributes">
+          <span class="qtop"><span>MAIN SCENARIO #4</span><span class="reward">COMPANION</span></span>
+          <b>Dalbi Companion</b><p>The pixel dokkaebi hosting this very channel — sprite companion with its own animations and moods, living in this portfolio.</p>
+          <p class="stack">SPRITES · JAVASCRIPT · THIS SITE</p></a>
+      </article>
+    </div>
+    <div class="win-foot">
+      <button class="arrow" id="ch-prevBtn" aria-label="Previous page">‹</button>
+      <div class="dots" id="ch-dots" aria-label="Choose page"></div>
+      <span class="pagecount" id="ch-pageCount">1 / 4</span>
+      <button class="arrow" id="ch-nextBtn" aria-label="Next page">›</button>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="ch-toast" aria-live="polite"></div>
+
+</div>
+
+    <main class="system-stage" id="skills">
       <section class="attributes-section" id="attributes" tabindex="-1" aria-label="Developer attribute panels">
         <div class="attributes-section__header">
           <p class="attributes-section__title">[ ATTRIBUTE ARCHIVE ]</p>
@@ -171,6 +324,22 @@
         </p>
       </section>
 
+      <section class="channel channel-quests" id="quests">
+    <p class="sec-kicker reveal">[ QUEST LOG ]</p>
+    <h2 class="reveal">Main scenarios</h2>
+    <p class="sub reveal">Real projects, honestly labelled — including which ones are learning quests and prototypes.</p>
+    <div class="grid">
+      <article class="card reveal"><h3>SCENARIO #1</h3><ul><li><b>BorrowLoop</b> — Laravel campus tool-sharing: borrowing, returns, maintenance.</li>
+        <li><a href="https://github.com/oussamaBekkali/pfr_projet_fil_rouge" rel="noopener">Open repository ↗</a></li></ul></article>
+      <article class="card reveal"><h3>SCENARIO #2 · LEARNING</h3><ul><li><b>MyGit</b> — Git internals in PHP: init, object hashing, staging.</li>
+        <li><a href="https://github.com/oussamaBekkali/Git_PHP" rel="noopener">Open repository ↗</a></li></ul></article>
+      <article class="card reveal"><h3>SCENARIO #3 · PROTOTYPE</h3><ul><li><b>Task Tracker</b> — task statuses and developer assignments in PHP/HTML/JavaScript.</li>
+        <li><a href="https://github.com/oussamaBekkali/Projet_technique" rel="noopener">Open repository ↗</a></li></ul></article>
+      <article class="card reveal"><h3>SCENARIO #4 · COMPANION</h3><ul><li><b>Dalbi Companion</b> — the dokkaebi host of this channel, sprite-animated in the portfolio itself.</li>
+        <li><a href="#channel-top">Meet Dalbi ↑</a></li></ul></article>
+    </div>
+  </section>
+
       <footer class="system-footer">
         <p class="system-footer__line">[ END OF CHARACTER STATUS TRANSMISSION ]</p>
         <nav class="system-footer__links" aria-label="External profiles">
@@ -188,7 +357,7 @@
     <script src="data/portfolio.js"></script>
     <script src="components/icons.js"></script>
     <script src="components/system.js"></script>
-    <script src="components/dalbi.js"></script>
     <script src="app.js"></script>
+    <script src="components/channel.js"></script>
   </body>
 </html>
