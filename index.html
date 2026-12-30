@@ -296,6 +296,12 @@ footer .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em}
   .page{max-height:56svh}
   .tabs button{font-size:.6rem;letter-spacing:.08em}
 }
+@keyframes linkBlink{0%,100%{opacity:1;text-shadow:0 0 0 transparent}50%{opacity:.4;text-shadow:0 0 16px var(--cyan)}}
+@keyframes questBlink{0%,100%{box-shadow:0 0 0 transparent}50%{box-shadow:0 0 22px rgba(70,224,255,.45)}}
+nav a,.social a,.card a,footer a{animation:linkBlink 1.5s ease-in-out infinite}
+.quest{animation:questBlink 1.5s ease-in-out infinite}
+nav a:hover,.social a:hover,.card a:hover,footer a:hover,.quest:hover,
+nav a:focus-visible,.social a:focus-visible,.card a:focus-visible,footer a:focus-visible,.quest:focus-visible{animation-play-state:paused;opacity:1}
 @media (hover:none){.dalbi:hover{filter:none}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -354,7 +360,7 @@ footer .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em}
     <p class="kicker">[ STAR STREAM · INCARNATION DETECTED ]</p>
     <h1>Oussama <span>Bekkali</span></h1>
     <p class="class">CLASS: FULL-STACK DEVELOPER</p>
-    <p class="lede">I build web applications with <strong>PHP, Laravel and JavaScript</strong> — and I'm currently training in <strong>mobile development at Solicode</strong>, levelling up TypeScript and advanced Laravel along the way.</p>
+    <p class="lede">I build web applications with <strong>PHP, Laravel and JavaScript</strong> — and I'm currently training in <strong>mobile development at Solicode</strong>, levelling up React Native, Alpine.js, Preline UI and advanced Laravel along the way.</p>
     <ul class="meta">
       <li>STATUS <b>ACTIVE</b></li>
       <li>TRAINING <b>SOLICODE · MOBILE</b></li>
@@ -421,7 +427,9 @@ footer .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em}
           <li>VS Code<small>EQUIPPED</small></li><li>AI Prompt Engineering<small>EQUIPPED</small></li>
           <li>AI Agents<small>EQUIPPED</small></li></ul></div>
         <div class="group"><h4>ACQUIRING</h4><ul class="chips">
-          <li class="acquiring">TypeScript<small>ACQUIRING</small></li>
+          <li class="acquiring">React Native<small>ACQUIRING</small></li>
+          <li class="acquiring">Alpine.js<small>ACQUIRING</small></li>
+          <li class="acquiring">Preline UI<small>ACQUIRING</small></li>
           <li class="acquiring">Advanced Laravel<small>ACQUIRING</small></li>
           <li class="acquiring">Mobile Development<small>ACQUIRING · SOLICODE</small></li></ul></div>
       </article>
@@ -438,7 +446,7 @@ footer .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em}
           <p>Organising relational data and structured queries. <em>MySQL</em></p></div></div>
         <div class="skill"><span class="glyph">AI</span><div><b>AI agent workflows</b>
           <p>Precise prompting and tool-using, multi-step agent flows. <em>Prompt engineering · AI agents</em></p></div></div>
-        <p class="note">Currently acquiring: TypeScript, advanced Laravel architecture, and mobile application development at Solicode.</p>
+        <p class="note">Currently acquiring: React Native, Alpine.js, Preline UI, advanced Laravel architecture, and mobile application development at Solicode.</p>
       </article>
 
       <article class="page" aria-label="Quests">
@@ -494,7 +502,9 @@ footer .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em}
         <li><b>AI Prompt Engineering</b> — precise model workflows</li>
         <li><b>AI Agents</b> — tool-using, multi-step flows</li></ul></article>
       <article class="card reveal"><h3>SKILLS IN PROGRESS</h3><ul>
-        <li><b>TypeScript</b> — acquiring</li>
+        <li><b>React Native</b> — acquiring</li>
+        <li><b>Alpine.js</b> — acquiring</li>
+        <li><b>Preline UI</b> — acquiring</li>
         <li><b>Advanced Laravel</b> — acquiring</li>
         <li><b>Mobile Development</b> — training at Solicode</li></ul></article>
     </div>
