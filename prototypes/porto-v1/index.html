@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#06101d">
+    <meta
+      name="description"
+      content="Oussama Bekkali's developer status file: full stack development, web and mobile, and a live record of skills in progress."
+    >
+    <title>Oussama Bekkali — Developer Status</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-code" viewBox="0 0 24 24">
+        <path d="m8 17-5-5 5-5M16 7l5 5-5 5m-2-12-4 14"/>
+      </symbol>
+      <symbol id="icon-server" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="7" rx="1"/>
+        <rect x="3" y="13" width="18" height="7" rx="1"/>
+        <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/>
+      </symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="5" rx="8" ry="3"/>
+        <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>
+      </symbol>
+      <symbol id="icon-branch" viewBox="0 0 24 24">
+        <circle cx="6" cy="3" r="2"/>
+        <circle cx="6" cy="21" r="2"/>
+        <circle cx="18" cy="6" r="2"/>
+        <path d="M6 5v14m12-11a6 6 0 0 1-6 6H6"/>
+      </symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24">
+        <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Zm7 12 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/>
+      </symbol>
+      <symbol id="icon-learn" viewBox="0 0 24 24">
+        <path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v6c3.5 3 8.5 3 12 0v-6m4-2v7"/>
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner shell">
+        <a class="identity" href="#top" aria-label="Oussama Bekkali, home">
+          <span class="identity__mark" aria-hidden="true">OB</span>
+          <span class="identity__text">
+            <span>OUSSAMA BEKKALI</span>
+            <small>DEVELOPER STATUS FILE</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#top">PROFILE <span>00</span></a>
+          <a href="#status">ATTRIBUTES <span>01</span></a>
+          <a href="#about">ABOUT <span>02</span></a>
+        </nav>
+        <div class="connection-state">
+          <span class="connection-state__light" aria-hidden="true"></span>
+          <span>PROFILE ACTIVE</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> SYSTEM PORTAL / 001</p>
+          <h1 id="hero-title">Choose your<br><span>record.</span></h1>
+          <p class="hero__intro">
+            Select a file to inspect. Profile, skills, and live status open in separate
+            system windows.
+          </p>
+          <div class="hero__actions">
+            <button class="system-button" type="button" aria-haspopup="dialog" aria-controls="profile-window" data-open-window="profile">
+              <span>[ OPEN PROFILE ]</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <button class="system-button system-button--quiet" type="button" aria-haspopup="dialog" aria-controls="skills-window" data-open-window="skills">
+              <span>[ OPEN SKILLS ]</span>
+            </button>
+            <button class="system-button system-button--quiet" type="button" aria-haspopup="dialog" aria-controls="status-window" data-open-window="status">
+              <span>[ OPEN STATUS ]</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="notice-window" aria-label="System message">
+          <div class="window-chrome" aria-hidden="true">
+            <span class="window-chrome__label">SYSTEM MESSAGE</span>
+            <span class="window-controls"><i></i><i></i><i></i></span>
+          </div>
+          <div class="notice-window__body">
+            <span class="notice-window__mark" aria-hidden="true">+</span>
+            <p class="eyebrow">[ SYSTEM INITIALIZED ]</p>
+            <p class="notice-window__title">DEVELOPER<br>PROFILE DETECTED</p>
+            <span class="notice-window__line" aria-hidden="true"></span>
+            <p class="notice-window__foot">PERSONAL FILE // ACCESS GRANTED</p>
+          </div>
+          <span class="window-index" aria-hidden="true">SYS.01 / PROFILE</span>
+        </aside>
+
+        <div class="hero__coordinate" aria-hidden="true">PROFILE 01&nbsp; / &nbsp;SYSTEM ONLINE</div>
+      </section>
+
+      <section class="status-section section-shell" id="status" aria-labelledby="system-directory-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__rule"></span> SYSTEM DIRECTORY / 03 FILES</p>
+            <h2 id="system-directory-title">[ SELECT A RECORD ]</h2>
+          </div>
+          <p class="section-heading__note">AUTHORIZED ACCESS // READY</p>
+        </div>
+
+        <div class="system-directory">
+          <article class="system-entry">
+            <span class="system-entry__index">FILE / 01</span>
+            <h3>Profile</h3>
+            <p>Identity, background, and current objective.</p>
+            <button class="system-entry__open" type="button" aria-haspopup="dialog" aria-controls="profile-window" data-open-window="profile">[ OPEN PROFILE ]</button>
+          </article>
+          <article class="system-entry">
+            <span class="system-entry__index">FILE / 02</span>
+            <h3>Skills</h3>
+            <p>Registered attributes and skills in progress.</p>
+            <button class="system-entry__open" type="button" aria-haspopup="dialog" aria-controls="skills-window" data-open-window="skills">[ OPEN SKILLS ]</button>
+          </article>
+          <article class="system-entry">
+            <span class="system-entry__index">FILE / 03</span>
+            <h3>Character status</h3>
+            <p>Current state and system notifications.</p>
+            <button class="system-entry__open" type="button" aria-haspopup="dialog" aria-controls="status-window" data-open-window="status">[ OPEN STATUS ]</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-section__index">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> PROFILE ACCESS / 04</p>
+          <span class="about-section__big-number" aria-hidden="true">04</span>
+        </div>
+        <div class="about-section__content">
+          <h2 id="about-title">The profile file is ready.</h2>
+          <p>Open the character record to view the complete professional profile.</p>
+          <button class="system-button" type="button" aria-haspopup="dialog" aria-controls="profile-window" data-open-window="profile">
+            <span>[ OPEN PROFILE ]</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="system-modal system-modal--profile" id="profile-window" aria-labelledby="profile-window-title" data-system-modal="profile">
+      <div class="system-modal__frame">
+        <header class="system-modal__bar">
+          <span class="window-chrome__label">[ PROFILE RECORD / 01 ]</span>
+          <span class="system-modal__indicators" aria-hidden="true">SYS / PROFILE / READ</span>
+          <button class="system-modal__close" type="button" aria-label="Close profile window" data-close-window>×</button>
+        </header>
+        <div class="system-modal__body">
+          <div class="profile-record__identity">
+            <p class="eyebrow">[ CHARACTER INFORMATION LOADED ]</p>
+            <h2 id="profile-window-title">Oussama Bekkali</h2>
+            <p class="profile-banner__class">FULL STACK DEVELOPER</p>
+            <p class="profile-record__tagline">A developer in progress.</p>
+          </div>
+          <div class="profile-record__grid">
+            <section class="profile-record__panel profile-record__about">
+              <p class="tech-label">ABOUT ME / INTRODUCTION</p>
+              <p>
+                Full stack development, web and mobile. A living record of the tools I use
+                and the skills I am building next.
+              </p>
+              <p>
+                My focus is full stack development across web and mobile. This status file
+                keeps the technologies in my toolkit separate from the subjects I am
+                actively learning—without assigning made-up levels or experience scores.
+              </p>
+            </section>
+            <section class="profile-record__panel">
+              <p class="tech-label">TECHNICAL BACKGROUND</p>
+              <strong>WEB &amp; MOBILE DEVELOPMENT</strong>
+              <p>Full stack development.</p>
+            </section>
+            <section class="profile-record__panel">
+              <p class="tech-label">EDUCATION &amp; TRAINING</p>
+              <p>No education or training details are listed in the current profile.</p>
+            </section>
+            <section class="profile-record__panel">
+              <p class="tech-label">EXPERIENCE</p>
+              <p>No work history or duration details are listed in the current profile.</p>
+            </section>
+            <section class="profile-record__panel profile-record__objective">
+              <p class="tech-label">CURRENT CAREER OBJECTIVE</p>
+              <strong>BUILDING DIGITAL EXPERIENCES</strong>
+            </section>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="system-modal system-modal--skills" id="skills-window" aria-labelledby="skills-window-title" data-system-modal="skills">
+      <div class="system-modal__frame">
+        <header class="system-modal__bar">
+          <span class="window-chrome__label">[ SKILL REGISTER / 05 CATEGORIES ]</span>
+          <span class="system-modal__indicators" aria-hidden="true">SYS / ATTRIBUTES / READ</span>
+          <button class="system-modal__close" type="button" aria-label="Close skills window" data-close-window>×</button>
+        </header>
+        <div class="system-modal__body system-modal__body--skills">
+          <div class="attribute-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__rule"></span> CHARACTER FILE / 02</p>
+              <h2 id="skills-window-title">DEVELOPER ATTRIBUTES</h2>
+            </div>
+            <p class="attribute-heading__note">NO LEVELS ASSIGNED<br>SKILLS SHOWN AS REGISTERED OR IN PROGRESS</p>
+          </div>
+          <div class="attribute-grid">
+            <article class="attribute-panel attribute-panel--frontend" id="frontend-attributes">
+              <div class="attribute-panel__head">
+                <span class="attribute-panel__number">01</span>
+                <h3>[ FRONTEND ATTRIBUTES ]</h3>
+                <svg class="attribute-panel__icon" aria-hidden="true"><use href="#icon-code"></use></svg>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="skill-row__copy"><strong>HTML5</strong><small>Semantic structure</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="skill-row__copy"><strong>CSS3</strong><small>Interface styling</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="skill-row__copy"><strong>JavaScript</strong><small>Browser-side logic</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="skill-row__copy"><strong>Tailwind CSS</strong><small>Utility-first styling</small></span><span class="skill-state">REGISTERED</span></li>
+              </ul>
+              <span class="panel-detail" aria-hidden="true">FRONT-END / A-01</span>
+            </article>
+            <article class="attribute-panel attribute-panel--backend">
+              <div class="attribute-panel__head">
+                <span class="attribute-panel__number">02</span>
+                <h3>[ BACKEND ATTRIBUTES ]</h3>
+                <svg class="attribute-panel__icon" aria-hidden="true"><use href="#icon-server"></use></svg>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-server"></use></svg><span class="skill-row__copy"><strong>PHP</strong><small>Server-side language</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-server"></use></svg><span class="skill-row__copy"><strong>Laravel</strong><small>PHP application framework</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-server"></use></svg><span class="skill-row__copy"><strong>WordPress</strong><small>Content management</small></span><span class="skill-state">REGISTERED</span></li>
+              </ul>
+              <span class="panel-detail" aria-hidden="true">SERVER / B-02</span>
+            </article>
+            <article class="attribute-panel attribute-panel--database">
+              <div class="attribute-panel__head">
+                <span class="attribute-panel__number">03</span>
+                <h3>[ DATABASE ATTRIBUTES ]</h3>
+                <svg class="attribute-panel__icon" aria-hidden="true"><use href="#icon-database"></use></svg>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-database"></use></svg><span class="skill-row__copy"><strong>MySQL</strong><small>Relational database</small></span><span class="skill-state">REGISTERED</span></li>
+              </ul>
+              <span class="panel-detail" aria-hidden="true">DATA / C-03</span>
+            </article>
+            <article class="attribute-panel attribute-panel--tools">
+              <div class="attribute-panel__head">
+                <span class="attribute-panel__number">04</span>
+                <h3>[ DEVELOPMENT TOOLS ]</h3>
+                <svg class="attribute-panel__icon" aria-hidden="true"><use href="#icon-branch"></use></svg>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-spark"></use></svg><span class="skill-row__copy"><strong>AI Prompt Engineering</strong><small>Prompt design</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-spark"></use></svg><span class="skill-row__copy"><strong>AI Agents</strong><small>Agent-based workflows</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-branch"></use></svg><span class="skill-row__copy"><strong>Git</strong><small>Version control</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-branch"></use></svg><span class="skill-row__copy"><strong>GitHub</strong><small>Code collaboration</small></span><span class="skill-state">REGISTERED</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="skill-row__copy"><strong>VS Code</strong><small>Code editor</small></span><span class="skill-state">REGISTERED</span></li>
+              </ul>
+              <span class="panel-detail" aria-hidden="true">TOOLS / D-04</span>
+            </article>
+            <article class="attribute-panel attribute-panel--learning" id="skills-in-progress">
+              <div class="attribute-panel__head">
+                <span class="attribute-panel__number">05</span>
+                <h3>[ SKILLS IN PROGRESS ]</h3>
+                <svg class="attribute-panel__icon" aria-hidden="true"><use href="#icon-learn"></use></svg>
+              </div>
+              <p class="learning-note">NEW SKILLS ARE BEING ACQUIRED...</p>
+              <ul class="skill-list">
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-learn"></use></svg><span class="skill-row__copy"><strong>TypeScript</strong><small>Typed JavaScript</small></span><span class="skill-state skill-state--learning">IN PROGRESS</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-learn"></use></svg><span class="skill-row__copy"><strong>Advanced Laravel</strong><small>Framework study</small></span><span class="skill-state skill-state--learning">IN PROGRESS</span></li>
+                <li class="skill-row"><svg class="skill-row__icon" aria-hidden="true"><use href="#icon-learn"></use></svg><span class="skill-row__copy"><strong>Mobile Application Development</strong><small>Mobile development</small></span><span class="skill-state skill-state--learning">IN PROGRESS</span></li>
+              </ul>
+              <span class="panel-detail" aria-hidden="true">LEARNING / E-05</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="system-modal system-modal--status" id="status-window" aria-labelledby="status-window-title" data-system-modal="status">
+      <div class="system-modal__frame">
+        <header class="system-modal__bar">
+          <span class="window-chrome__label">[ STATUS FILE / 03 ]</span>
+          <span class="system-modal__indicators" aria-hidden="true">SYS / CHARACTER / READ</span>
+          <button class="system-modal__close" type="button" aria-label="Close status window" data-close-window>×</button>
+        </header>
+        <div class="system-modal__body system-modal__body--status">
+          <h2 class="sr-only" id="status-window-title">Character status</h2>
+          <div class="status-layout">
+            <aside class="signal-stack" aria-label="System notifications">
+              <p class="signal signal--active"><span class="signal__dot"></span>[ SYSTEM ] SKILL DATABASE LOADED</p>
+              <p class="signal"><span class="signal__dot"></span>[ SYSTEM ] NEW KNOWLEDGE DETECTED</p>
+              <p class="signal"><span class="signal__dot"></span>[ SYSTEM ] DEVELOPMENT MODE ACTIVE</p>
+            </aside>
+            <article class="status-window" id="character-status-window" aria-label="Character information">
+              <div class="window-chrome">
+                <span class="window-chrome__label">[ CHARACTER STATUS ]</span>
+                <span class="window-controls" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <div class="status-window__inner">
+                <div class="profile-banner">
+                  <div>
+                    <p class="eyebrow">[ CHARACTER INFORMATION LOADED ]</p>
+                    <h3>Oussama Bekkali</h3>
+                    <p class="profile-banner__class">FULL STACK DEVELOPER</p>
+                  </div>
+                  <div class="active-stamp">
+                    <span class="active-stamp__ring" aria-hidden="true"><span></span></span>
+                    <span>STATUS<br><strong>ACTIVE</strong></span>
+                  </div>
+                </div>
+                <div class="profile-data">
+                  <div class="profile-data__item">
+                    <span class="tech-label">SPECIALIZATION</span>
+                    <strong>WEB &amp; MOBILE DEVELOPMENT</strong>
+                  </div>
+                  <div class="profile-data__item">
+                    <span class="tech-label">CURRENT OBJECTIVE</span>
+                    <strong>BUILDING DIGITAL EXPERIENCES</strong>
+                  </div>
+                </div>
+                <div class="status-window__footer">
+                  <span>PROFILE SYNCED</span>
+                  <span class="status-window__footer-mark" aria-hidden="true">///</span>
+                  <span>SKILLS RECORD FOLLOWS</span>
+                </div>
+              </div>
+              <span class="frame-corner frame-corner--top" aria-hidden="true"></span>
+              <span class="frame-corner frame-corner--bottom" aria-hidden="true"></span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner shell">
+        <span>OUSSAMA BEKKALI <span aria-hidden="true">/</span> DEVELOPER PROFILE</span>
+        <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+        <span class="site-footer__status"><span class="connection-state__light" aria-hidden="true"></span> DEVELOPMENT MODE ACTIVE</span>
+      </div>
+    </footer>
+
+    <aside class="companion" aria-label="Nox, portfolio companion" data-expression="surprised" data-minimized="false">
+      <button
+        class="companion__trigger"
+        type="button"
+        aria-label="Talk to Nox"
+        aria-expanded="false"
+        aria-controls="companion-dialogue"
+        data-companion-toggle
+      >
+        <svg class="companion__sprite" viewBox="0 0 180 220" aria-hidden="true">
+          <defs>
+            <radialGradient id="nox-fur" cx="0" cy="0" r="1" gradientTransform="matrix(92 110 -96 80 50 30)" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#fff"/>
+              <stop offset=".68" stop-color="#e8f4ff"/>
+              <stop offset="1" stop-color="#9ab8d7"/>
+            </radialGradient>
+            <linearGradient id="nox-mantle" x1="39" y1="119" x2="145" y2="194" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#15244d"/>
+              <stop offset=".55" stop-color="#101832"/>
+              <stop offset="1" stop-color="#283d71"/>
+            </linearGradient>
+            <radialGradient id="nox-iris" cx="0" cy="0" r="1" gradientTransform="matrix(0 13 -10 0 0 0)" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#d8caff"/>
+              <stop offset=".46" stop-color="#8f79ff"/>
+              <stop offset="1" stop-color="#4338a9"/>
+            </radialGradient>
+          </defs>
+          <g class="nox__particles" aria-hidden="true">
+            <path class="nox__spark nox__spark--one" d="m22 72 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+            <path class="nox__spark nox__spark--two" d="m151 89 2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/>
+            <circle class="nox__spark nox__spark--three" cx="31" cy="111" r="2"/>
+            <circle class="nox__spark nox__spark--four" cx="150" cy="53" r="2.5"/>
+          </g>
+          <ellipse class="nox__shadow" cx="90" cy="207" rx="38" ry="6"/>
+          <path class="nox__foot" d="M67 182q-8 10-5 21 3 8 12 4l10-17m22-8q8 10 5 21-3 8-12 4l-10-17"/>
+          <path class="nox__mantle" d="M51 111q38 15 77 0l17 44-7 31q-46 22-97 0l-8-31z"/>
+          <path class="nox__mantle-fold" d="m82 121-11 47 18-9 13 27 10-53m-35 22 32-19m-40 41 19-9 28 12"/>
+          <path class="nox__mantle-edge" d="M49 156q42 15 93-1m-98 27q42 18 94 1"/>
+          <path class="nox__glyph" d="m90 137 7 7-7 7-7-7z"/>
+          <path class="nox__glyph-line" d="M90 140v8m-4-4h8"/>
+          <path class="nox__hand nox__hand--left" d="M46 142q-13-8-18 1-3 7 7 11 8 3 14-3"/>
+          <path class="nox__hand nox__hand--right" d="M134 142q13-8 18 1 3 7-7 11-8 3-14-3"/>
+          <path class="nox__crystal nox__crystal--left" d="m53 49-13-27 17 10 8 16-6 8z"/>
+          <path class="nox__crystal-shine" d="m44 27 11 8 5 13"/>
+          <path class="nox__crystal nox__crystal--right" d="m119 48 14-37 7 30-12 15z"/>
+          <path class="nox__crystal-shine" d="m134 16 1 24-7 12"/>
+          <path class="nox__fur" d="M44 111q-12-3-10-15-9-7-4-17-5-10 4-18-1-11 10-15 2-12 15-13 7-12 20-7 11-11 20-2 11-8 20 1 13-4 18 9 13 0 17 12 12 4 10 16 9 8 3 17 6 11-4 18 1 12-12 17-11 13-24 10-10 10-23 3-10 7-20-2-12 5-19-3-13 2-16-9-12 1-13-11z"/>
+          <path class="nox__fur-highlight" d="M46 71q5-22 25-25m9-7q13-7 22 2m22 13q10 8 8 19M39 91q-2 10 5 14"/>
+          <path class="nox__forehead-mark" d="m90 53 5 5-5 5-5-5z"/>
+          <path class="nox__forehead-glow" d="M90 55v6m-3-3h6"/>
+
+          <g class="nox__expression nox__expression--happy" aria-hidden="true">
+            <path class="nox__happy-eye" d="M57 80q8 9 16 0m22 0q8 9 16 0"/>
+            <path class="nox__smile" d="M80 96q10 12 20 0"/>
+            <path class="nox__cheek" d="m48 88 5 2m67-2-5 2"/>
+          </g>
+          <g class="nox__expression nox__expression--surprised" aria-hidden="true">
+            <ellipse class="nox__eye-white" cx="66" cy="79" rx="10" ry="14"/>
+            <ellipse class="nox__eye-white" cx="114" cy="79" rx="10" ry="14"/>
+            <ellipse class="nox__iris" cx="68" cy="81" rx="5.6" ry="8.5"/>
+            <ellipse class="nox__iris" cx="112" cy="81" rx="5.6" ry="8.5"/>
+            <circle class="nox__eye-glint" cx="70" cy="77" r="2"/>
+            <circle class="nox__eye-glint" cx="114" cy="77" r="2"/>
+            <ellipse class="nox__mouth-open" cx="90" cy="100" rx="5" ry="7"/>
+          </g>
+          <g class="nox__expression nox__expression--curious" aria-hidden="true">
+            <ellipse class="nox__eye-white" cx="66" cy="80" rx="9" ry="12"/>
+            <ellipse class="nox__eye-white" cx="114" cy="80" rx="11" ry="14"/>
+            <ellipse class="nox__iris" cx="68" cy="81" rx="5" ry="8"/>
+            <ellipse class="nox__iris" cx="116" cy="81" rx="6" ry="9"/>
+            <circle class="nox__eye-glint" cx="70" cy="77" r="2"/>
+            <circle class="nox__eye-glint" cx="118" cy="77" r="2"/>
+            <path class="nox__brow" d="m57 64 16-2m32 4 17-3"/>
+            <path class="nox__small-smile" d="M87 99q5 3 10 0"/>
+          </g>
+          <g class="nox__expression nox__expression--thinking" aria-hidden="true">
+            <ellipse class="nox__eye-white" cx="66" cy="81" rx="10" ry="10"/>
+            <ellipse class="nox__eye-white" cx="114" cy="81" rx="10" ry="10"/>
+            <ellipse class="nox__iris" cx="69" cy="84" rx="5" ry="6"/>
+            <ellipse class="nox__iris" cx="117" cy="84" rx="5" ry="6"/>
+            <path class="nox__lid" d="M55 77q11-10 22-1m26 1q11-10 22-1"/>
+            <path class="nox__small-smile" d="m86 100 8-1"/>
+            <path class="nox__thought" d="m133 58 4-6 4 6-4 6z"/>
+          </g>
+          <g class="nox__expression nox__expression--excited" aria-hidden="true">
+            <ellipse class="nox__eye-white" cx="66" cy="79" rx="11" ry="14"/>
+            <ellipse class="nox__eye-white" cx="114" cy="79" rx="11" ry="14"/>
+            <path class="nox__star-eye" d="m66 71 2.5 5 5.5.8-4 4 .9 5.5-4.9-2.7-4.9 2.7.9-5.5-4-4 5.5-.8z"/>
+            <path class="nox__star-eye" d="m114 71 2.5 5 5.5.8-4 4 .9 5.5-4.9-2.7-4.9 2.7.9-5.5-4-4 5.5-.8z"/>
+            <path class="nox__mouth-open nox__mouth-wide" d="M80 93q10-6 20 0-1 12-10 12t-10-12z"/>
+          </g>
+          <g class="nox__expression nox__expression--unimpressed" aria-hidden="true">
+            <ellipse class="nox__eye-white" cx="66" cy="82" rx="10" ry="9"/>
+            <ellipse class="nox__eye-white" cx="114" cy="82" rx="10" ry="9"/>
+            <ellipse class="nox__iris" cx="68" cy="84" rx="5" ry="5"/>
+            <ellipse class="nox__iris" cx="116" cy="84" rx="5" ry="5"/>
+            <path class="nox__lid" d="M55 80q11-12 22-3m26 3q11-12 22-3"/>
+            <path class="nox__flat-mouth" d="M84 101h12"/>
+            <path class="nox__brow" d="m56 70 17-4m33 4 17-4"/>
+          </g>
+          <g class="nox__expression nox__expression--sleepy" aria-hidden="true">
+            <path class="nox__sleep-eye" d="M57 82q9 7 18 0m22 0q9 7 18 0"/>
+            <path class="nox__small-smile" d="M86 99q4 2 8 0"/>
+            <text class="nox__zzz" x="127" y="68">z</text>
+          </g>
+        </svg>
+        <span class="companion__name" aria-hidden="true">NOX</span>
+      </button>
+
+      <section
+        class="companion__dialogue"
+        id="companion-dialogue"
+        aria-label="Nox's dialogue"
+        hidden
+        data-companion-dialogue
+      >
+        <div class="companion__dialogue-head">
+          <span>CHANNEL // NOX</span>
+          <button class="companion__close" type="button" aria-label="Close Nox's dialogue" data-companion-close>×</button>
+        </div>
+        <p class="companion__message" aria-hidden="true" data-companion-message></p>
+        <p class="sr-only" aria-live="polite" aria-atomic="true" data-companion-announcement></p>
+        <nav class="companion__links" aria-label="Suggested portfolio sections">
+          <a href="#top">PROFILE <span>↗</span></a>
+          <button class="companion__section-open" type="button" aria-haspopup="dialog" aria-controls="skills-window" data-open-window="skills">SKILLS <span>↗</span></button>
+          <a href="#about">ABOUT <span>↗</span></a>
+        </nav>
+        <div class="companion__controls">
+          <button type="button" aria-pressed="false" data-companion-mute>MUTE AUTO</button>
+          <button type="button" data-companion-minimize>MINIMIZE</button>
+        </div>
+        <span class="companion__pointer" aria-hidden="true"></span>
+      </section>
+      <button class="companion__restore" type="button" hidden data-companion-restore>RESTORE NOX</button>
+      <span class="sr-only" aria-live="polite" data-companion-status></span>
+    </aside>
+  </body>
+</html>
